@@ -1,0 +1,418 @@
+@import url('https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+body {
+    font-family: 'Mona Sans', sans-serif;
+    background-color: #081028;
+    color: #AEB9E1;
+}
+
+.rdrCalendarWrapper {
+    width: 100% !important;
+    background: #081028;
+}
+
+.rdrMonths {
+    font-size: 10px;
+}
+
+.rdrDateDisplayWrapper {
+    font-size: 10px;
+    background-color: #0f172a !important;
+}
+
+.rdrDateInput {
+    background-color: #1e293b !important;
+}
+
+.rdrMonth {
+    width: 100% !important;
+}
+
+.custom-calendar .rdrCalendarWrapper {
+    background-color: #0f172a !important;
+    color: #fff;
+}
+
+.rdrMonthAndYearPickers {
+    font-size: 10px;
+}
+
+.custom-calendar .rdrMonthAndYearPickers select {
+    background-color: #1e293b;
+    color: #fff;
+}
+
+.rdrMonthAndYearPickers select {
+    padding: 5px 5px !important;
+}
+
+.rdrNextPrevButton {
+    margin: 0 !important;
+    background-color: #1e293b !important;
+}
+
+.custom-calendar .rdrDayNumber span {
+    color: #cbd5e1;
+}
+
+.custom-calendar .rdrDayHovered,
+.custom-calendar .rdrDayActive {
+    background: #1e40af;
+}
+
+.custom-calendar .rdrDayStartPreview,
+.custom-calendar .rdrDayInPreview,
+.custom-calendar .rdrDayEndPreview {
+    background: rgba(30, 64, 175, 0.2);
+}
+
+.custom-calendar .rdrDayToday .rdrDayNumber span {
+    border: 1px solid #94a3b8;
+}
+
+@media screen and (max-width: 1280px) {
+    .rounded-border-total-revenue {
+        border-radius: 12px !important;
+    }
+
+    .border-page {
+        border-radius: 12px !important;
+        border: 0.6px solid #343B4F !important;
+    }
+}
+
+.recharts-sector:focus {
+    outline: none !important;
+}
+
+.fill-primary {
+    fill: #FFFFFF !important;
+}
+
+@theme inline {
+    --radius-sm: calc(var(--radius) - 4px);
+    --radius-md: calc(var(--radius) - 2px);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) + 4px);
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+    --color-popover: var(--popover);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-destructive: var(--destructive);
+    --color-border: var(--border);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
+    --color-chart-1: var(--chart-1);
+    --color-chart-2: var(--chart-2);
+    --color-chart-3: var(--chart-3);
+    --color-chart-4: var(--chart-4);
+    --color-chart-5: var(--chart-5);
+    --color-sidebar: var(--sidebar);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+    --radius: 0.625rem;
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.145 0 0);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.145 0 0);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.145 0 0);
+    --primary: oklch(0.205 0 0);
+    --primary-foreground: oklch(0.985 0 0);
+    --secondary: oklch(0.97 0 0);
+    --secondary-foreground: oklch(0.205 0 0);
+    --muted: oklch(0.97 0 0);
+    --muted-foreground: oklch(0.556 0 0);
+    --accent: oklch(0.97 0 0);
+    --accent-foreground: oklch(0.205 0 0);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: oklch(0.922 0 0);
+    --input: oklch(0.922 0 0);
+    --ring: oklch(0.708 0 0);
+    --chart-1: oklch(0.646 0.222 41.116);
+    --chart-2: oklch(0.6 0.118 184.704);
+    --chart-3: oklch(0.398 0.07 227.392);
+    --chart-4: oklch(0.828 0.189 84.429);
+    --chart-5: oklch(0.769 0.188 70.08);
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: oklch(0.145 0 0);
+    --sidebar-primary: oklch(0.205 0 0);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.97 0 0);
+    --sidebar-accent-foreground: oklch(0.205 0 0);
+    --sidebar-border: oklch(0.922 0 0);
+    --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.985 0 0);
+    --card: oklch(0.205 0 0);
+    --card-foreground: oklch(0.985 0 0);
+    --popover: oklch(0.205 0 0);
+    --popover-foreground: oklch(0.985 0 0);
+    --primary: oklch(0.922 0 0);
+    --primary-foreground: oklch(0.205 0 0);
+    --secondary: oklch(0.269 0 0);
+    --secondary-foreground: oklch(0.985 0 0);
+    --muted: oklch(0.269 0 0);
+    --muted-foreground: oklch(0.708 0 0);
+    --accent: oklch(0.269 0 0);
+    --accent-foreground: oklch(0.985 0 0);
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 15%);
+    --ring: oklch(0.556 0 0);
+    --chart-1: oklch(0.488 0.243 264.376);
+    --chart-2: oklch(0.696 0.17 162.48);
+    --chart-3: oklch(0.769 0.188 70.08);
+    --chart-4: oklch(0.627 0.265 303.9);
+    --chart-5: oklch(0.645 0.246 16.439);
+    --sidebar: oklch(0.205 0 0);
+    --sidebar-foreground: oklch(0.985 0 0);
+    --sidebar-primary: oklch(0.488 0.243 264.376);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.269 0 0);
+    --sidebar-accent-foreground: oklch(0.985 0 0);
+    --sidebar-border: oklch(1 0 0 / 10%);
+    --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+    * {
+        @apply border-border outline-ring/50;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+
+@media screen and (max-width: 1280px) {
+    .overlay-chat {
+        position: fixed;
+        inset: 0;
+        height: 100vh;
+        z-index: 10000000;
+        overflow-x: hidden;
+        transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+        opacity: 1;
+        transform: translateX(0);
+        /* Começa visível */
+    }
+
+    .overlay-chat-hidden {
+        opacity: 0;
+        transform: translateX(100%);
+        pointer-events: none;
+    }
+
+}
+
+@import 'react-day-picker/dist/style.css';
+
+/* Sobrescreve estilos da lib */
+.rdp {
+    --rdp-accent-color: #c084fc;
+    --rdp-background-color: #0f172a;
+    background-color: #0f172a;
+    border-radius: 0.5rem;
+}
+
+.rdp-day_selected:not(.rdp-day_outside) {
+    background-color: #c084fc;
+}
+/* 
+.rdp-weekday {
+    text-align: left !important;
+    padding: 15px;
+
+} */
+
+.rdp-weekday,
+.rdp-caption_label,
+.rdp-selected {
+    font-size: 12px !important;
+    font-weight: 400 !important;
+}
+
+.rdp-caption_label {
+    padding-left: 10px;
+}
+
+.rdp-outside {
+    color: #AEB9E1;
+}
+
+.rdp-today .rdp-day_button {
+    background: #CB3CFF;
+    color: #FFFFFF !important;
+    border-radius: 100%;
+    box-shadow: 0 4px 4px rgba(96, 91, 255, 0.2) !important;
+}
+
+.rdp-month_caption {
+    padding-top: 5px !important;
+    padding-bottom: 20px 0 !important;
+}
+/* 
+.rdp-day_button {
+    width: 0 !important;
+} */
+
+.rdp-month table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+.rdp-day_button {
+    margin: auto !important;
+}
+
+.rdp-nav {
+    padding-right: 5px;
+}
+
+/* custom-calendar.css */
+.react-calendar {
+    background-color: transparent;
+    color: white;
+    border: none;
+    font-family: 'Mona Sans', sans-serif !important;
+
+}
+
+.react-calendar__month-view__weekdays {
+    font-size: 12px;
+    font-weight: 400;
+    color: #FFFFFF;
+    text-align: left;
+    /* Tailwind slate-400 */
+}
+
+.react-calendar__tile {
+    padding: 0.5rem 0;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    text-align: left !important;
+    /* Tailwind slate-200 */
+}
+
+.react-calendar__tile:disabled {
+    background-color: transparent;
+    color: #AEB9E1;
+}
+
+.react-calendar__tile--active {
+    background-color: transparent;
+}
+
+.react-calendar__navigation {
+    display: none;
+}
+
+.react-calendar__month-view__days__day--neighboringMonth {
+    opacity: 0.2;
+}
+
+.react-calendar__month-view__weekdays abbr {
+    text-decoration: none;
+    /* Remove underline */
+    border: none;
+    /* Remove dotted border */
+    cursor: default;
+    /* Remove help cursor */
+}
+
+.react-calendar__tile:not(.react-calendar__month-view__days__day--neighboringMonth) {
+    color: #FFFFFF !important;
+    font-weight: 400;
+}
+
+
+
+
+
+@media screen and (min-width: 1280px) {
+    .calendar:nth-child(1) {
+        border-right: 1px solid #7E89AC;
+        border-bottom: 1px solid #7E89AC;
+    }
+
+    .calendar:nth-child(2) {
+        border-right: 1px solid #7E89AC;
+        border-bottom: 1px solid #7E89AC;
+    }
+
+
+    .calendar:nth-child(3) {
+        border-bottom: 1px solid #7E89AC;
+    }
+
+    .calendar:nth-child(4) {
+        border-right: 1px solid #7E89AC;
+        border-bottom: 1px solid #7E89AC;
+    }
+
+    .calendar:nth-child(5) {
+        border-right: 1px solid #7E89AC;
+        border-bottom: 1px solid #7E89AC;
+    }
+
+    .calendar:nth-child(6) {
+        border-bottom: 1px solid #7E89AC;
+    }
+
+    .calendar:nth-child(7) {
+        border-right: 1px solid #7E89AC;
+        border-bottom: 1px solid #7E89AC;
+    }
+
+    .calendar:nth-child(8) {
+        border-right: 1px solid #7E89AC;
+        border-bottom: 1px solid #7E89AC;
+    }
+
+    .calendar:nth-child(9) {
+        border-bottom: 1px solid #7E89AC;
+    }
+
+    .calendar:nth-child(10) {
+        border-right: 1px solid #7E89AC;
+    }
+
+    .calendar:nth-child(11) {
+        border-right: 1px solid #7E89AC;
+    }
+
+
+    .react-calendar__month-view__weekdays__weekday {
+        text-align: left !important;
+        padding: 0 !important;
+    }
+}
